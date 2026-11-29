@@ -112,7 +112,7 @@ export function Contact() {
 
       <section id="kontak" className="bg-neutral-50 py-16 dark:bg-neutral-900">
         <div className="mx-auto grid max-w-page gap-10 px-4 lg:grid-cols-2 lg:items-center">
-          <div>
+          <div className="text-center md:text-left">
             <p className="text-xs font-semibold uppercase tracking-widest text-kovaa-orange dark:text-orange-300">
               {t('contact.eyebrow')}
             </p>
