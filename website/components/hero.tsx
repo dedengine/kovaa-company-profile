@@ -35,7 +35,7 @@ function HeroSlide({ src, alt, priority }: { src: string; alt: string; priority:
         alt={alt}
         width={1920}
         height={1080}
-        className="hero-image absolute right-0 top-0 h-full w-auto max-w-none"
+        className="hero-image absolute left-1/2 top-0 h-full w-auto max-w-none -translate-x-1/2 md:left-auto md:right-0 md:translate-x-0"
         priority={priority}
       />
     </>

@@ -25,7 +25,7 @@ export function About() {
           </div>
         </div>
 
-        <div data-reveal>
+        <div data-reveal className="text-center">
           <p className="text-xs font-semibold uppercase tracking-widest text-kovaa-orange dark:text-orange-300">
             {t('about.eyebrow')}
           </p>
