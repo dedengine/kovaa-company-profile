@@ -1,13 +1,43 @@
 'use client'
 
 import { useState, type FormEvent } from 'react'
-import { PiWhatsappLogo } from 'react-icons/pi'
+import { PiEnvelope, PiMapPin, PiPhone, PiWhatsappLogo } from 'react-icons/pi'
 import { contact } from '@/data/contact'
 import { dictionary } from '@/lib/i18n'
 import { useI18n } from '@/lib/i18n-provider'
 
 const FIELD_CLASS =
   'w-full rounded-xl border border-neutral-200 bg-white px-4 py-3 text-sm text-neutral-900 outline-none transition-colors placeholder:text-neutral-400 focus:border-kovaa-blue focus-visible:outline-2 focus-visible:outline-kovaa-blue dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-100 dark:placeholder:text-neutral-500 dark:focus:border-blue-400 dark:focus-visible:outline-blue-400'
+
+type InfoCardProps = {
+  icon: typeof PiMapPin
+  label: string
+  value: string
+  href?: string
+}
+
+function InfoCard({ icon: Icon, label, value, href }: InfoCardProps) {
+  return (
+    <div className="rounded-2xl border border-neutral-200 bg-white p-5 text-center shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-kovaa-blue/10 text-kovaa-blue dark:bg-blue-500/15 dark:text-blue-300">
+        <Icon size={22} aria-hidden="true" />
+      </span>
+      <h3 className="mt-3 text-sm font-semibold text-neutral-900 dark:text-white">{label}</h3>
+      {href ? (
+        <p className="mt-1 text-sm text-neutral-700 dark:text-neutral-300">
+          <a
+            href={href}
+            className="cursor-pointer hover:text-kovaa-blue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kovaa-blue dark:hover:text-blue-300"
+          >
+            {value}
+          </a>
+        </p>
+      ) : (
+        <p className="mt-1 text-sm text-neutral-700 dark:text-neutral-300">{value}</p>
+      )}
+    </div>
+  )
+}
 
 export function Contact() {
   const { t, lang } = useI18n()
@@ -34,19 +64,57 @@ export function Contact() {
   }
 
   return (
-    <section id="kontak" className="bg-neutral-50 py-16 dark:bg-neutral-900">
-      <div className="mx-auto max-w-page px-4">
-        <div className="overflow-hidden rounded-2xl border border-neutral-200 shadow-sm dark:border-neutral-800">
-          <iframe
-            title={t('contact.mapTitle')}
-            src={`https://maps.google.com/maps?q=${encodeURIComponent(contact.address)}&z=15&output=embed`}
-            className="h-80 w-full md:h-96"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
-        </div>
+    <>
+      <section id="lokasi" className="bg-white py-16 dark:bg-neutral-950">
+        <div className="mx-auto max-w-page px-4">
+          <div className="mx-auto max-w-2xl text-center">
+            <p className="text-xs font-semibold uppercase tracking-widest text-kovaa-orange dark:text-orange-300">
+              {t('contact.locationEyebrow')}
+            </p>
+            <h2 className="mt-2 font-heading text-3xl font-bold tracking-tight text-neutral-900 dark:text-white md:text-4xl">
+              {t('contact.locationTitle')}
+            </h2>
+          </div>
 
-        <div className="mt-10 grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div className="mt-10 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_minmax(0,1fr)] lg:items-stretch">
+            <div className="flex flex-col justify-center gap-4">
+              <InfoCard
+                icon={PiMapPin}
+                label={t('contact.addressLabel')}
+                value={contact.address}
+              />
+            </div>
+
+            <div className="min-h-80 overflow-hidden rounded-2xl border border-neutral-200 shadow-sm dark:border-neutral-800">
+              <iframe
+                title={t('contact.mapTitle')}
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(contact.address)}&z=15&output=embed`}
+                className="h-full w-full"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+
+            <div className="flex flex-col justify-center gap-4">
+              <InfoCard
+                icon={PiPhone}
+                label={t('contact.phoneLabel')}
+                value={contact.phone}
+                href={`tel:${contact.phone.replace(/\s/g, '')}`}
+              />
+              <InfoCard
+                icon={PiEnvelope}
+                label={t('contact.emailLabel')}
+                value={contact.email}
+                href={`mailto:${contact.email}`}
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kontak" className="bg-neutral-50 py-16 dark:bg-neutral-900">
+        <div className="mx-auto grid max-w-page gap-10 px-4 lg:grid-cols-2 lg:items-center">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-kovaa-orange dark:text-orange-300">
               {t('contact.eyebrow')}
@@ -84,14 +152,14 @@ export function Contact() {
                 />
               </div>
               <div>
-                <label htmlFor="contact-phone" className="sr-only">{t('contact.phoneLabel')}</label>
+                <label htmlFor="contact-phone" className="sr-only">{t('contact.phoneFieldLabel')}</label>
                 <input
                   id="contact-phone"
                   type="tel"
                   required
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  placeholder={t('contact.phoneLabel')}
+                  placeholder={t('contact.phoneFieldLabel')}
                   className={FIELD_CLASS}
                 />
               </div>
@@ -135,7 +203,7 @@ export function Contact() {
             </p>
           </form>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   )
 }

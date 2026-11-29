@@ -30,10 +30,11 @@ describe('Contact project form', () => {
     renderContact()
     expect(document.getElementById('kontak')).not.toBeNull()
     expect(screen.getByText('START A PROJECT')).toBeDefined()
-    expect(screen.getByRole('heading', { level: 2 })).toHaveTextContent(
-      'Ceritakan Kebutuhan Proyek Anda',
-    )
-    for (const key of ['nameLabel', 'companyLabel', 'phoneLabel', 'needLabel'] as const) {
+    expect(
+      screen.getByRole('heading', { level: 2, name: 'Ceritakan Kebutuhan Proyek Anda' }),
+    ).toBeDefined()
+    expect(screen.getByRole('heading', { level: 2, name: 'Temukan Kami' })).toBeDefined()
+    for (const key of ['nameLabel', 'companyLabel', 'phoneFieldLabel', 'needLabel'] as const) {
       expect(screen.getByPlaceholderText(dictionary.id.contact[key])).toBeDefined()
     }
     expect(screen.getByRole('combobox')).toBeDefined()
