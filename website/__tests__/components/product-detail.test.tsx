@@ -3,7 +3,6 @@ import { describe, expect, it } from 'vitest'
 import { I18nProvider } from '@/lib/i18n-provider'
 import { ProductDetail } from '@/components/product-detail'
 import { products } from '@/data/products'
-import { contact } from '@/data/contact'
 
 const product = products[0]
 
@@ -35,14 +34,12 @@ describe('ProductDetail', () => {
     expect(screen.getByRole('link', { name: 'Beranda' })).toHaveAttribute('href', '/')
   })
 
-  it('opens WhatsApp with the product name prefilled', () => {
+  it('routes WhatsApp enquiries to the contact form', () => {
     renderDetail()
     const links = screen.getAllByRole('link', { name: 'Tanya Produk Ini' })
     expect(links.length).toBeGreaterThanOrEqual(1)
     for (const wa of links) {
-      const href = wa.getAttribute('href') ?? ''
-      expect(href.startsWith(`https://wa.me/${contact.whatsapp}`)).toBe(true)
-      expect(decodeURIComponent(href)).toContain(product.name.id)
+      expect(wa).toHaveAttribute('href', '/#kontak')
     }
   })
 
@@ -51,7 +48,7 @@ describe('ProductDetail', () => {
     const bar = screen.getByTestId('sticky-cta')
     expect(within(bar).getByRole('link', { name: 'Tanya Produk Ini' })).toHaveAttribute(
       'href',
-      expect.stringContaining('https://wa.me/'),
+      '/#kontak',
     )
     expect(within(bar).getByRole('link', { name: 'Kembali ke Semua Produk' })).toHaveAttribute(
       'href',

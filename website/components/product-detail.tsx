@@ -5,16 +5,13 @@ import Link from 'next/link'
 import { PiArrowLeft, PiWhatsappLogo } from 'react-icons/pi'
 import { categories } from '@/data/categories'
 import type { Product } from '@/data/products'
-import { contact } from '@/data/contact'
 import { useI18n } from '@/lib/i18n-provider'
 
 export function ProductDetail({ product }: { product: Product }) {
   const { t, lang } = useI18n()
   const categoryLabel =
     categories.find((c) => c.id === product.category)?.label[lang] ?? ''
-  const waHref = `https://wa.me/${contact.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(
-    t('detail.waMessage').replace('{product}', product.name[lang]),
-  )}`
+  const waHref = `/#kontak`
 
   return (
     <div className="mx-auto max-w-page px-4 py-10 md:py-14">
