@@ -12,6 +12,8 @@ const SLIDES = [
   '/assets/hero-2.jpg',
   '/assets/hero-3.jpg',
   '/assets/hero-4.jpg',
+  '/assets/hero-5.webp',
+  '/assets/hero-6.webp',
 ] as const
 
 const SLIDE_INTERVAL = 5000

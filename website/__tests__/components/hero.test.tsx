@@ -67,7 +67,7 @@ function heroImageSrc() {
 }
 
 describe('Hero carousel', () => {
-  it('cycles the four images with the arrow buttons', async () => {
+  it('cycles the six images with the arrow buttons', async () => {
     const user = userEvent.setup()
     renderPage()
     expect(heroImageSrc()).toContain('hero-1.jpg')
@@ -79,7 +79,7 @@ describe('Hero carousel', () => {
     expect(heroImageSrc()).toContain('hero-1.jpg')
 
     await user.click(screen.getByRole('button', { name: 'Gambar sebelumnya' }))
-    expect(heroImageSrc()).toContain('hero-4.jpg')
+    expect(heroImageSrc()).toContain('hero-6.webp')
   })
 
   it('advances to the next image every five seconds', () => {
