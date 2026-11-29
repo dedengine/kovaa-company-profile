@@ -32,7 +32,7 @@ export function About() {
           <h2 className="mt-2 font-heading text-3xl font-bold tracking-tight text-neutral-900 dark:text-white md:text-4xl">
             {t('about.title')}
           </h2>
-          <div className="mt-6 space-y-4 text-lg text-neutral-700 dark:text-neutral-300">
+          <div className="mt-6 space-y-4 text-justify text-lg text-neutral-700 dark:text-neutral-300">
             <p>{t('about.body1')}</p>
             <p>{t('about.body2')}</p>
           </div>
