@@ -27,7 +27,7 @@ function HeroSlide({ src, alt, priority }: { src: string; alt: string; priority:
         fill
         sizes="100vw"
         aria-hidden="true"
-        className="scale-110 object-cover opacity-90 blur-2xl"
+        className="hidden scale-110 object-cover opacity-90 blur-2xl md:block"
       />
       <Image
         key={src}
@@ -35,7 +35,7 @@ function HeroSlide({ src, alt, priority }: { src: string; alt: string; priority:
         alt={alt}
         width={1920}
         height={1080}
-        className="hero-image absolute right-0 top-1/2 w-full max-w-none -translate-y-1/2 md:top-0 md:h-full md:w-auto md:translate-y-0"
+        className="hero-image absolute right-0 top-0 w-full max-w-none md:h-full md:w-auto"
         priority={priority}
       />
     </>
@@ -163,7 +163,7 @@ export function Hero() {
         </p>
         <h1
           data-reveal
-          className="mt-4 font-heading text-4xl font-bold leading-tight tracking-tight text-kovaa-blue dark:text-white md:text-5xl lg:text-6xl"
+          className="mt-4 font-heading text-3xl font-bold leading-tight tracking-tight text-kovaa-blue dark:text-white md:text-5xl lg:text-6xl"
         >
             {t('hero.title')}
         </h1>
