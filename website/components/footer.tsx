@@ -10,7 +10,7 @@ const LINKS = [
     { id: 'keunggulan', key: 'nav.keunggulan' },
     { id: 'produk', key: 'nav.produk' },
     { id: 'proses', key: 'nav.proses' },
-    { id: 'kontak', key: 'nav.kontak' },
+    { id: 'lokasi', key: 'nav.lokasi' },
 ] as const;
 
 export function Footer() {

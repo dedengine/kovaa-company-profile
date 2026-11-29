@@ -36,6 +36,11 @@ describe('SiteHeader + Hero', () => {
     expect(document.querySelector('a[href="#kontak"]')).not.toBeNull()
   })
 
+  it('points the Kontak menu item to the location section', () => {
+    renderPage()
+    expect(document.querySelector('a[href="#lokasi"]')).not.toBeNull()
+  })
+
   it('includes the services menu item after About', () => {
     renderPage()
     const about = document.querySelector('a[href="#tentang"]')
