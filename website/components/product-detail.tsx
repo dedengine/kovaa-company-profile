@@ -63,8 +63,6 @@ export function ProductDetail({ product }: { product: Product }) {
           <div className="mt-8 hidden items-center gap-3 md:flex">
             <a
               href={waHref}
-              target="_blank"
-              rel="noopener noreferrer"
               aria-label={t('detail.askViaWa')}
               title={t('detail.askViaWa')}
               className="inline-flex h-12 w-12 cursor-pointer items-center justify-center rounded-full bg-kovaa-orange text-white shadow-lg transition-[transform,box-shadow] hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kovaa-orange motion-reduce:transition-none motion-reduce:hover:translate-y-0"
@@ -97,8 +95,6 @@ export function ProductDetail({ product }: { product: Product }) {
         </Link>
         <a
           href={waHref}
-          target="_blank"
-          rel="noopener noreferrer"
           className="inline-flex h-12 flex-1 cursor-pointer items-center justify-center gap-2 rounded-full bg-kovaa-orange text-sm font-semibold text-white shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kovaa-orange"
         >
           <PiWhatsappLogo size={20} />

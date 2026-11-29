@@ -15,5 +15,6 @@ describe('CtaBanner', () => {
     )
     const cta = screen.getByRole('link', { name: /Hubungi via WhatsApp/ })
     expect(cta).toHaveAttribute('href', '/#kontak')
+    expect(cta).not.toHaveAttribute('target')
   })
 })
