@@ -27,7 +27,7 @@ function HeroSlide({ src, alt, priority }: { src: string; alt: string; priority:
         fill
         sizes="100vw"
         aria-hidden="true"
-        className="scale-110 object-cover opacity-50 blur-2xl"
+        className="scale-110 object-cover opacity-90 blur-2xl"
       />
       <Image
         key={src}
@@ -148,12 +148,12 @@ export function Hero() {
 
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-white/70 via-white/40 to-transparent dark:from-neutral-950/70 dark:via-neutral-950/40 dark:to-transparent md:bg-gradient-to-r md:from-white md:via-white/85 md:to-transparent md:dark:from-neutral-950 md:dark:via-neutral-950/85 md:dark:to-transparent"
+        className="absolute inset-0 bg-gradient-to-b from-white/85 via-white/55 to-white/20 dark:from-neutral-950/85 dark:via-neutral-950/55 dark:to-neutral-950/20 md:bg-gradient-to-r md:from-white md:via-white/70 md:to-transparent md:dark:from-neutral-950/90 md:dark:via-neutral-950/40 md:dark:to-transparent"
       />
 
       <div
         ref={content}
-        className="relative mx-4 mt-4 rounded-2xl bg-white/85 p-5 shadow-lg backdrop-blur-md dark:bg-neutral-950/80 md:mx-auto md:mt-0 md:max-w-page md:rounded-none md:bg-transparent md:p-0 md:py-32 md:shadow-none md:backdrop-blur-none lg:py-40"
+        className="relative mx-auto max-w-page px-4 pb-16 pt-8 md:py-32 lg:py-40"
       >
         <p
           data-reveal
