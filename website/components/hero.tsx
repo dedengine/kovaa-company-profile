@@ -191,7 +191,10 @@ export function Hero() {
             {t('hero.ctaContact')}
           </Link>
         </div>
-        <div className="mt-6 flex justify-center gap-1.5 md:mt-12" aria-hidden="true">
+        <div
+          className="mt-6 flex justify-center gap-1.5 md:absolute md:bottom-8 md:left-1/2 md:z-20 md:mt-0 md:-translate-x-1/2"
+          aria-hidden="true"
+        >
           {SLIDES.map((slide, dot) => (
             <span
               key={slide}
