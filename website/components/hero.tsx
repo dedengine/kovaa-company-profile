@@ -27,7 +27,7 @@ function HeroSlide({ src, alt, priority }: { src: string; alt: string; priority:
         fill
         sizes="100vw"
         aria-hidden="true"
-        className="hidden scale-110 object-cover opacity-90 blur-2xl md:block"
+        className="hidden scale-105 object-cover opacity-70 blur-lg md:block"
       />
       <Image
         key={src}
