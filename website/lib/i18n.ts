@@ -169,7 +169,7 @@ export const dictionary = {
             phoneLabel: 'Telepon / WhatsApp',
             phoneFieldLabel: 'Nomor Whatsapp (Misal: 081234xxx)',
             emailLabel: 'Email',
-            locationEyebrow: 'Lokasi Kami',
+            locationEyebrow: 'Kontak Kami',
             locationTitle: 'Temukan Kami',
         },
         footer: {
@@ -344,7 +344,7 @@ export const dictionary = {
             phoneLabel: 'Phone / WhatsApp',
             phoneFieldLabel: 'WhatsApp Number (e.g. 081234xxx)',
             emailLabel: 'Email',
-            locationEyebrow: 'Our Location',
+            locationEyebrow: 'Contact Us',
             locationTitle: 'Find Us',
         },
         footer: {
