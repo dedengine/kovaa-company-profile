@@ -101,7 +101,7 @@ export function Contact() {
               <iframe
                 title={t('contact.mapTitle')}
                 src={`https://maps.google.com/maps?q=${encodeURIComponent(contact.address)}&z=15&output=embed`}
-                className="h-full w-full"
+                className="h-full w-full dark:invert-[0.92] dark:hue-rotate-180 dark:brightness-90"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
