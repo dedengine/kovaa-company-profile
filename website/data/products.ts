@@ -270,18 +270,153 @@ export const products: Product[] = [
       en: 'Cube booth with blue light strips by KOVAA',
     },
   },  {
-    id: 'rak-display-sayur-buah',
-    slug: 'rak-display-sayur-buah',
+    id: 'retail-furniture-installation-relocation-1',
+    slug: 'retail-furniture-installation-relocation-1',
     category: 'rak-sayur-buah',
-    name: { id: 'Rak Sayur & Buah', en: 'Fruit & Veg Shelf' },
+    name: { id: 'Retail Furniture Installation & Relocation 1', en: 'Retail Furniture Installation & Relocation 1' },
     description: {
-      id: 'Rak display kayu khusus sayur dan buah, tampilan segar dan mudah dijangkau pembeli.',
-      en: 'Wooden display shelf designed for fresh fruit and vegetable presentation.',
+      id: 'Pemasangan signage lightbox MEMORY LANE dengan huruf timbul menyala dan pintu kaca black frame pada fasad toko.',
+      en: 'Installation of a MEMORY LANE lightbox sign with illuminated raised letters and a black-framed glass door on a storefront.',
     },
-    image: '/products/rak-display-sayur-buah.png',
+    image: '/products/retail-furniture-installation-relocation-1.webp',
     alt: {
-      id: 'Rak display kayu untuk sayur dan buah',
-      en: 'Wooden display shelf for fruit and vegetables',
+      id: 'Pemasangan signage lightbox MEMORY LANE dengan huruf timbul menyala dan pintu kaca black frame pada fasad toko.',
+      en: 'Installation of a MEMORY LANE lightbox sign with illuminated raised letters and a black-framed glass door on a storefront.',
+    },
+  },
+  {
+    id: 'retail-furniture-installation-relocation-2',
+    slug: 'retail-furniture-installation-relocation-2',
+    category: 'rak-sayur-buah',
+    name: { id: 'Retail Furniture Installation & Relocation 2', en: 'Retail Furniture Installation & Relocation 2' },
+    description: {
+      id: 'Deretan gerobak display kaca bermerek Chatsu dengan branding kuning-merah yang siap dipakai di area ritel.',
+      en: 'A row of Chatsu-branded glass display carts with yellow-and-red graphics, ready for retail use.',
+    },
+    image: '/products/retail-furniture-installation-relocation-2.webp',
+    alt: {
+      id: 'Deretan gerobak display kaca bermerek Chatsu dengan branding kuning-merah yang siap dipakai di area ritel.',
+      en: 'A row of Chatsu-branded glass display carts with yellow-and-red graphics, ready for retail use.',
+    },
+  },
+  {
+    id: 'retail-furniture-installation-relocation-3',
+    slug: 'retail-furniture-installation-relocation-3',
+    category: 'rak-sayur-buah',
+    name: { id: 'Retail Furniture Installation & Relocation 3', en: 'Retail Furniture Installation & Relocation 3' },
+    description: {
+      id: 'Pemasangan signage dan etalase kaca Rantasa dengan pencahayaan lampu gantung di sediakala.',
+      en: 'Installation of Rantasa signage and a glass display case with hanging lights at the storefront.',
+    },
+    image: '/products/retail-furniture-installation-relocation-3.webp',
+    alt: {
+      id: 'Pemasangan signage dan etalase kaca Rantasa dengan pencahayaan lampu gantung di sediakala.',
+      en: 'Installation of Rantasa signage and a glass display case with hanging lights at the storefront.',
+    },
+  },
+  {
+    id: 'retail-furniture-installation-relocation-4',
+    slug: 'retail-furniture-installation-relocation-4',
+    category: 'rak-sayur-buah',
+    name: { id: 'Retail Furniture Installation & Relocation 4', en: 'Retail Furniture Installation & Relocation 4' },
+    description: {
+      id: 'Signage Enakko Chicken menyala dengan warna merah-hijau-kuning serta etalase dan counter ritel di kiosk.',
+      en: 'Illuminated Enakko Chicken signage in red, green and yellow, with a display case and retail counter at a kiosk.',
+    },
+    image: '/products/retail-furniture-installation-relocation-4.webp',
+    alt: {
+      id: 'Signage Enakko Chicken menyala dengan warna merah-hijau-kuning serta etalase dan counter ritel di kiosk.',
+      en: 'Illuminated Enakko Chicken signage in red, green and yellow, with a display case and retail counter at a kiosk.',
+    },
+  },
+  {
+    id: 'retail-furniture-installation-relocation-5',
+    slug: 'retail-furniture-installation-relocation-5',
+    category: 'rak-sayur-buah',
+    name: { id: 'Retail Furniture Installation & Relocation 5', en: 'Retail Furniture Installation & Relocation 5' },
+    description: {
+      id: 'Box delivery motor Ayam Geprek bergambar ayam crispy dengan branding merah-kuning untuk kebutuhan pengiriman.',
+      en: 'Ayam Geprek motorcycle delivery boxes with crispy chicken graphics and red-yellow branding for delivery use.',
+    },
+    image: '/products/retail-furniture-installation-relocation-5.webp',
+    alt: {
+      id: 'Box delivery motor Ayam Geprek bergambar ayam crispy dengan branding merah-kuning untuk kebutuhan pengiriman.',
+      en: 'Ayam Geprek motorcycle delivery boxes with crispy chicken graphics and red-yellow branding for delivery use.',
+    },
+  },
+  {
+    id: 'retail-furniture-installation-relocation-6',
+    slug: 'retail-furniture-installation-relocation-6',
+    category: 'rak-sayur-buah',
+    name: { id: 'Retail Furniture Installation & Relocation 6', en: 'Retail Furniture Installation & Relocation 6' },
+    description: {
+      id: 'Pemasangan counter stainless Enakko Chicken dengan wrapping brand oleh tim di lokasi toko.',
+      en: 'Installation of an Enakko Chicken stainless counter with brand wrapping by the team on site.',
+    },
+    image: '/products/retail-furniture-installation-relocation-6.webp',
+    alt: {
+      id: 'Pemasangan counter stainless Enakko Chicken dengan wrapping brand oleh tim di lokasi toko.',
+      en: 'Installation of an Enakko Chicken stainless counter with brand wrapping by the team on site.',
+    },
+  },
+  {
+    id: 'retail-furniture-installation-relocation-7',
+    slug: 'retail-furniture-installation-relocation-7',
+    category: 'rak-sayur-buah',
+    name: { id: 'Retail Furniture Installation & Relocation 7', en: 'Retail Furniture Installation & Relocation 7' },
+    description: {
+      id: 'Papan menu Pada Teh Suka dua tingkat dengan desain kuning-biru dan info harga minuman.',
+      en: 'Two-tier Pada Teh Suka menu board with a yellow-and-blue design and drink price listings.',
+    },
+    image: '/products/retail-furniture-installation-relocation-7.webp',
+    alt: {
+      id: 'Papan menu Pada Teh Suka dua tingkat dengan desain kuning-biru dan info harga minuman.',
+      en: 'Two-tier Pada Teh Suka menu board with a yellow-and-blue design and drink price listings.',
+    },
+  },
+  {
+    id: 'retail-furniture-installation-relocation-8',
+    slug: 'retail-furniture-installation-relocation-8',
+    category: 'rak-sayur-buah',
+    name: { id: 'Retail Furniture Installation & Relocation 8', en: 'Retail Furniture Installation & Relocation 8' },
+    description: {
+      id: 'Tenda Bintang Mas Magnum Max dengan booth Sunny Chick dan gerbung makanan di area outdoor.',
+      en: 'Bintang Mas Magnum Max canopy with a Sunny Chick booth and food cart in an outdoor area.',
+    },
+    image: '/products/retail-furniture-installation-relocation-8.webp',
+    alt: {
+      id: 'Tenda Bintang Mas Magnum Max dengan booth Sunny Chick dan gerbung makanan di area outdoor.',
+      en: 'Bintang Mas Magnum Max canopy with a Sunny Chick booth and food cart in an outdoor area.',
+    },
+  },
+  {
+    id: 'retail-furniture-installation-relocation-9',
+    slug: 'retail-furniture-installation-relocation-9',
+    category: 'rak-sayur-buah',
+    name: { id: 'Retail Furniture Installation & Relocation 9', en: 'Retail Furniture Installation & Relocation 9' },
+    description: {
+      id: 'Gerobak Sunny Chick dengan logo Sunny Chick, etalase kaca, dan branding Maju Abizz di area tenda.',
+      en: 'Sunny Chick cart with logo, glass display case, and Maju Abizz branding under a canopy.',
+    },
+    image: '/products/retail-furniture-installation-relocation-9.webp',
+    alt: {
+      id: 'Gerobak Sunny Chick dengan logo Sunny Chick, etalase kaca, dan branding Maju Abizz di area tenda.',
+      en: 'Sunny Chick cart with logo, glass display case, and Maju Abizz branding under a canopy.',
+    },
+  },
+  {
+    id: 'retail-furniture-installation-relocation-10',
+    slug: 'retail-furniture-installation-relocation-10',
+    category: 'rak-sayur-buah',
+    name: { id: 'Retail Furniture Installation & Relocation 10', en: 'Retail Furniture Installation & Relocation 10' },
+    description: {
+      id: 'Gerobak Sunny Chick Express di dalam hall dengan deretan meja putih berskir putih dan tirai merah.',
+      en: 'Sunny Chick Express cart inside a hall with a row of skirted white tables and red curtains.',
+    },
+    image: '/products/retail-furniture-installation-relocation-10.webp',
+    alt: {
+      id: 'Gerobak Sunny Chick Express di dalam hall dengan deretan meja putih berskir putih dan tirai merah.',
+      en: 'Sunny Chick Express cart inside a hall with a row of skirted white tables and red curtains.',
     },
   },
 ]

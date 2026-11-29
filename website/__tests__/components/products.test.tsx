@@ -18,9 +18,9 @@ function cards() {
 }
 
 describe('Products row', () => {
-  it('shows all 18 products in one row', () => {
+  it('shows all 27 products in one row', () => {
     renderProducts()
-    expect(cards()).toHaveLength(18)
+    expect(cards()).toHaveLength(27)
   })
 
   it('filters products by category', async () => {
