@@ -35,7 +35,7 @@ function HeroSlide({ src, alt, priority }: { src: string; alt: string; priority:
         alt={alt}
         width={1920}
         height={1080}
-        className="hero-image absolute right-0 top-0 w-full max-w-none md:h-full md:w-auto"
+        className="hero-image absolute right-0 top-0 h-full w-auto max-w-none"
         priority={priority}
       />
     </>
@@ -153,7 +153,7 @@ export function Hero() {
 
       <div
         ref={content}
-        className="relative mx-auto max-w-page px-4 pb-16 pt-8 md:py-32 lg:py-40"
+        className="relative mx-auto max-w-page px-4 pb-10 pt-6 md:py-32 lg:py-40"
       >
         <p
           data-reveal
