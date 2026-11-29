@@ -76,26 +76,13 @@ export function Contact() {
             </h2>
           </div>
 
-          <div className="mt-10 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_minmax(0,1fr)] lg:items-stretch">
+          <div className="mt-10 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] lg:items-stretch">
             <div className="flex flex-col justify-center gap-4">
               <InfoCard
                 icon={PiMapPin}
                 label={t('contact.addressLabel')}
                 value={contact.address}
               />
-            </div>
-
-            <div className="min-h-80 overflow-hidden rounded-2xl border border-neutral-200 shadow-sm dark:border-neutral-800">
-              <iframe
-                title={t('contact.mapTitle')}
-                src={`https://maps.google.com/maps?q=${encodeURIComponent(contact.address)}&z=15&output=embed`}
-                className="h-full w-full"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            </div>
-
-            <div className="flex flex-col justify-center gap-4">
               <InfoCard
                 icon={PiPhone}
                 label={t('contact.phoneLabel')}
@@ -107,6 +94,16 @@ export function Contact() {
                 label={t('contact.emailLabel')}
                 value={contact.email}
                 href={`mailto:${contact.email}`}
+              />
+            </div>
+
+            <div className="min-h-80 overflow-hidden rounded-2xl border border-neutral-200 shadow-sm dark:border-neutral-800">
+              <iframe
+                title={t('contact.mapTitle')}
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(contact.address)}&z=15&output=embed`}
+                className="h-full w-full"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
               />
             </div>
           </div>
