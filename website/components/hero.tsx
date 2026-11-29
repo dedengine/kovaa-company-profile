@@ -47,6 +47,7 @@ export function Hero() {
   const content = useRef<HTMLDivElement>(null)
   const ctaPrimary = useRef<HTMLAnchorElement>(null)
   const ctaSecondary = useRef<HTMLAnchorElement>(null)
+  const touchStart = useRef<number | null>(null)
   const [index, setIndex] = useState(0)
   const [previous, setPrevious] = useState<number | null>(null)
   const [fading, setFading] = useState(false)
@@ -100,6 +101,15 @@ export function Hero() {
       onMouseLeave={() => setPaused(false)}
       onFocusCapture={() => setPaused(true)}
       onBlurCapture={() => setPaused(false)}
+      onTouchStart={(event) => {
+        touchStart.current = event.touches[0].clientX
+      }}
+      onTouchEnd={(event) => {
+        if (touchStart.current === null) return
+        const distance = event.changedTouches[0].clientX - touchStart.current
+        if (Math.abs(distance) > 40) step(distance < 0 ? 1 : -1)
+        touchStart.current = null
+      }}
     >
       <div className="absolute inset-0 bg-kovaa-navy dark:bg-neutral-950">
         {previous !== null && (
@@ -123,7 +133,7 @@ export function Hero() {
         type="button"
         onClick={() => step(-1)}
         aria-label={t('hero.previousImage')}
-        className="absolute left-2 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-white/80 text-kovaa-blue shadow-md transition-[opacity,background-color] hover:bg-white hover:text-kovaa-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kovaa-blue dark:bg-neutral-950/70 dark:text-blue-300 dark:hover:bg-neutral-950 md:left-4 md:h-12 md:w-12 md:pointer-events-none md:opacity-0 md:group-hover:pointer-events-auto md:group-hover:opacity-100 md:group-focus-within:pointer-events-auto md:group-focus-within:opacity-100"
+        className="absolute left-4 top-1/2 z-20 hidden h-12 w-12 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-white/80 text-kovaa-blue shadow-md transition-[opacity,background-color] hover:bg-white hover:text-kovaa-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kovaa-blue dark:bg-neutral-950/70 dark:text-blue-300 dark:hover:bg-neutral-950 md:flex md:pointer-events-none md:opacity-0 md:group-hover:pointer-events-auto md:group-hover:opacity-100 md:group-focus-within:pointer-events-auto md:group-focus-within:opacity-100"
       >
         <PiCaretLeft size={22} aria-hidden="true" />
       </button>
@@ -131,19 +141,19 @@ export function Hero() {
         type="button"
         onClick={() => step(1)}
         aria-label={t('hero.nextImage')}
-        className="absolute right-2 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-white/80 text-kovaa-blue shadow-md transition-[opacity,background-color] hover:bg-white hover:text-kovaa-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kovaa-blue dark:bg-neutral-950/70 dark:text-blue-300 dark:hover:bg-neutral-950 md:right-4 md:h-12 md:w-12 md:pointer-events-none md:opacity-0 md:group-hover:pointer-events-auto md:group-hover:opacity-100 md:group-focus-within:pointer-events-auto md:group-focus-within:opacity-100"
+        className="absolute right-4 top-1/2 z-20 hidden h-12 w-12 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-white/80 text-kovaa-blue shadow-md transition-[opacity,background-color] hover:bg-white hover:text-kovaa-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-kovaa-blue dark:bg-neutral-950/70 dark:text-blue-300 dark:hover:bg-neutral-950 md:flex md:pointer-events-none md:opacity-0 md:group-hover:pointer-events-auto md:group-hover:opacity-100 md:group-focus-within:pointer-events-auto md:group-focus-within:opacity-100"
       >
         <PiCaretRight size={22} aria-hidden="true" />
       </button>
 
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-white via-white to-white/30 dark:from-neutral-950 dark:via-neutral-950 dark:to-neutral-950/30 md:bg-gradient-to-r md:from-white md:via-white/85 md:to-transparent md:dark:from-neutral-950 md:dark:via-neutral-950/85 md:dark:to-transparent"
+        className="absolute inset-0 bg-gradient-to-b from-white/70 via-white/40 to-transparent dark:from-neutral-950/70 dark:via-neutral-950/40 dark:to-transparent md:bg-gradient-to-r md:from-white md:via-white/85 md:to-transparent md:dark:from-neutral-950 md:dark:via-neutral-950/85 md:dark:to-transparent"
       />
 
       <div
         ref={content}
-        className="relative mx-auto max-w-page px-4 pb-16 pt-8 md:py-32 lg:py-40"
+        className="relative mx-4 mt-4 rounded-2xl bg-white/85 p-5 shadow-lg backdrop-blur-md dark:bg-neutral-950/80 md:mx-auto md:mt-0 md:max-w-page md:rounded-none md:bg-transparent md:p-0 md:py-32 md:shadow-none md:backdrop-blur-none lg:py-40"
       >
         <p
           data-reveal
@@ -180,6 +190,16 @@ export function Hero() {
             >
             {t('hero.ctaContact')}
           </Link>
+        </div>
+        <div className="mt-6 flex justify-center gap-1.5 md:hidden" aria-hidden="true">
+          {SLIDES.map((slide, dot) => (
+            <span
+              key={slide}
+              className={`h-1.5 rounded-full transition-all ${
+                dot === index ? 'w-5 bg-kovaa-blue dark:bg-blue-300' : 'w-1.5 bg-neutral-400/70'
+              }`}
+            />
+          ))}
         </div>
       </div>
     </section>
