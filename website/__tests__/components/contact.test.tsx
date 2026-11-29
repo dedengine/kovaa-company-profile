@@ -31,7 +31,7 @@ describe('Contact project form', () => {
     expect(document.getElementById('kontak')).not.toBeNull()
     expect(screen.getByText('START A PROJECT')).toBeDefined()
     expect(screen.getByRole('heading', { level: 2 })).toHaveTextContent(
-      'Butuh Interior Fit-Out, Custom Furniture, Booth, atau Media Promosi?',
+      'Ceritakan Kebutuhan Proyek Anda',
     )
     for (const key of ['nameLabel', 'companyLabel', 'phoneLabel', 'needLabel'] as const) {
       expect(screen.getByPlaceholderText(dictionary.id.contact[key])).toBeDefined()

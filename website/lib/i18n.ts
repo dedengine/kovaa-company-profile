@@ -153,8 +153,8 @@ export const dictionary = {
         contact: {
             eyebrow: 'START A PROJECT',
             footerTitle: 'Hubungi Kami',
-            title: 'Butuh Interior Fit-Out, Custom Furniture, Booth, atau Media Promosi?',
-            subtitle: 'Ceritakan kebutuhannya, sisanya biar kami yang pikirkan. Diskusikan kebutuhan pengerjaan interior komersial, furniture custom, booth exhibition, media promosi, serta bongkar pasang dan relayout furniture outlet bersama KOVAA.',
+            title: 'Ceritakan Kebutuhan Proyek Anda',
+            subtitle: 'Diskusikan kebutuhan interior komersial, furniture custom, booth, dan media promosi bersama tim KOVAA.',
             nameLabel: 'Nama Lengkap',
             companyLabel: 'Asal Perusahaan (Misal: PT Deta...)',
             phoneLabel: 'Nomor Whatsapp (Misal: 081234xxx)',
@@ -322,8 +322,8 @@ export const dictionary = {
         contact: {
             eyebrow: 'START A PROJECT',
             footerTitle: 'Contact Us',
-            title: 'Need Interior Fit-Out, Custom Furniture, Booths, or Promotional Media?',
-            subtitle: 'Tell us what you need, leave the rest to us. Discuss commercial interiors, custom furniture, exhibition booths, promotional media, and furniture outlet dismantling or re-layout with the KOVAA team.',
+            title: 'Tell Us About Your Project',
+            subtitle: 'Discuss commercial interiors, custom furniture, booths, and promotional media with the KOVAA team.',
             nameLabel: 'Full Name',
             companyLabel: 'Company (e.g. PT Deta...)',
             phoneLabel: 'WhatsApp Number (e.g. 081234xxx)',
