@@ -192,7 +192,7 @@ export function Hero() {
           </Link>
         </div>
         <div
-          className="absolute bottom-8 left-1/2 z-20 flex -translate-x-1/2 gap-1.5"
+          className="absolute bottom-3 left-1/2 z-20 flex -translate-x-1/2 gap-1.5"
           aria-hidden="true"
         >
           {SLIDES.map((slide, dot) => (
