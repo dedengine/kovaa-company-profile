@@ -21,13 +21,13 @@ export const products: Product[] = [
     category: 'rak-supermarket',
     name: { id: 'Commercial Interior & Fit-Out 1', en: 'Commercial Interior & Fit-Out 1' },
     description: {
-      id: 'Meja resepsionis dengan finishing biru-putih, laci penyimpanan, dan panel samping kokoh untuk area depan toko atau kantor.',
-      en: 'Reception desk with a blue-and-white finish, built-in drawers, and a solid side panel for a store or office front area.',
+      id: 'Kabinet meja laboratorium dengan meja kerja putih, laci biru, dan panel dinding pelindung.',
+      en: 'Laboratory table cabinet with a white worktop, blue drawers, and a protective back panel.',
     },
     image: '/products/commercial-interior-fit-out-1.webp',
     alt: {
-      id: 'Meja resepsionis KOVAA dengan laci dan panel samping biru-putih',
-      en: 'KOVAA reception desk with drawers and a blue-and-white side panel',
+      id: 'Kabinet meja laboratorium KOVAA dengan laci biru dan panel pelindung',
+      en: 'KOVAA laboratory table cabinet with blue drawers and a protective panel',
     },
   },
   {
@@ -256,20 +256,6 @@ export const products: Product[] = [
     },
   },
   {
-    id: 'booth-exhibition-event-setup-3',
-    slug: 'booth-exhibition-event-setup-3',
-    category: 'drawer',
-    name: { id: 'Booth Exhibition & Event Setup 3', en: 'Booth Exhibition & Event Setup 3' },
-    description: {
-      id: 'Booth interaktif berbentuk kubus dengan garis cahaya biru dan grafis Touch, pass, on di area atrium.',
-      en: 'Interactive cube booth with blue light strips and Touch, pass, on graphics in an atrium area.',
-    },
-    image: '/products/booth-exhibition-event-setup-3.webp',
-    alt: {
-      id: 'Booth kubus dengan garis cahaya biru oleh KOVAA',
-      en: 'Cube booth with blue light strips by KOVAA',
-    },
-  },  {
     id: 'retail-furniture-installation-relocation-1',
     slug: 'retail-furniture-installation-relocation-1',
     category: 'rak-sayur-buah',

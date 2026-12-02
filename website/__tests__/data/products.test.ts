@@ -5,13 +5,13 @@ import { categories } from '@/data/categories'
 import { products } from '@/data/products'
 
 describe('products data', () => {
-  it('has exactly 27 products', () => {
-    expect(products).toHaveLength(27)
+  it('has exactly 26 products', () => {
+    expect(products).toHaveLength(26)
   })
 
   it('has unique ids and slugs', () => {
-    expect(new Set(products.map((p) => p.id)).size).toBe(27)
-    expect(new Set(products.map((p) => p.slug)).size).toBe(27)
+    expect(new Set(products.map((p) => p.id)).size).toBe(26)
+    expect(new Set(products.map((p) => p.slug)).size).toBe(26)
   })
 
   it('assigns every product a valid category', () => {

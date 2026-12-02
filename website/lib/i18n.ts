@@ -36,7 +36,7 @@ export const dictionary = {
             imageAlt: 'Rak supermarket KOVAA tampil rapi dalam sebuah toko modern',
         },
         ctaBanner: {
-            title: 'Siap Memperkuat Tampilan Toko Anda?',
+            title: 'Siap Memperkuat Tampilan Usaha Anda?',
             subtitle: 'Diskusikan kebutuhan rak Anda dengan tim KOVAA dan dapatkan penawaran terbaik: custom ukuran, material kokoh, siap pasang.',
             cta: 'Hubungi via WhatsApp',
             imageAlt: 'Rak KOVAA terpasang di area toko',
@@ -210,7 +210,7 @@ export const dictionary = {
             imageAlt: 'KOVAA supermarket shelving neatly displayed in a modern store',
         },
         ctaBanner: {
-            title: 'Ready to Strengthen Your Store Display?',
+            title: 'Ready to Strengthen Your Business Display?',
             subtitle:
                 'Discuss your shelving needs with the KOVAA team and get the best offer: custom dimensions, durable materials, ready to install.',
             cta: 'Chat on WhatsApp',

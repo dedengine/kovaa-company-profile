@@ -11,7 +11,7 @@ describe('CtaBanner', () => {
       </I18nProvider>,
     )
     expect(screen.getByRole('heading', { level: 2 })).toHaveTextContent(
-      'Siap Memperkuat Tampilan Toko Anda?',
+      'Siap Memperkuat Tampilan Usaha Anda?',
     )
     const cta = screen.getByRole('link', { name: /Hubungi via WhatsApp/ })
     expect(cta).toHaveAttribute('href', '/#kontak')
